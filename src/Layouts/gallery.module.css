@@ -1,0 +1,19 @@
+.main{
+
+}
+.gif_container{
+  position: relative;
+}
+.gallerygif{
+  position: absolute;
+  width: 22%;
+  align-self: center;
+}
+.galleryimg{
+  /* position: absolute; */
+  width: 100%;
+  height: auto;
+}
+.project_section{
+    padding: 5% 15%;
+}

@@ -1,0 +1,87 @@
+:root {
+  --c-background: white;
+  --c-text: black;
+  --c-border: rgb(0, 157, 209); /* Border color stays same */
+  --c-hover-text: #22356f; /* Example hover/active text color */
+}
+
+/* Navbar base */
+.navbar {
+  height: 10vh;
+  background-color: var(--c-background);
+}
+
+/* Responsive logo */
+.logo {
+  height: 9vh;
+  transition: height 0.3s ease;
+}
+
+
+
+@media (max-width: 480px) {
+  .logo {
+    height: 6vh;
+  }
+}
+@media (min-width: 481px) and (max-width: 768px) {
+  .logo {
+    height: 7vh;
+  }
+}
+@media (min-width: 769px) and (max-width: 1200px) {
+  .logo {
+    height: 8vh;
+  }
+}
+
+.navLink {
+  cursor: pointer;
+  position: relative;
+  padding: 5px 7px;
+  background: white;
+  color: var(--c-text, #111);
+  transition: color 0.3s;
+  box-sizing: border-box;
+  text-decoration: none;
+}
+
+.navLink::after,
+.navLink::before {
+  content: "";
+  position: absolute;
+  width: 10px;
+  height: 10px;
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 0.2s;
+}
+
+.navLink::after {
+  top: -1px;
+  left: -1px;
+  border-top: 3px solid var(--c-border, #1e97c6);
+  border-left: 3px solid var(--c-border, #1e97c6);
+}
+
+.navLink::before {
+  bottom: -1px;
+  right: -1px;
+  border-bottom: 3px solid var(--c-border, #1e97c6);
+  border-right: 3px solid var(--c-border, #1e97c6);
+}
+
+/* Show corners ONLY on hover or active */
+.navLink:hover::after,
+.navLink:hover::before,
+.navLink.active::after,
+.navLink.active::before {
+  opacity: 1;
+}
+
+/* Red font color on hover and active */
+.navLink:hover,
+.navLink.active {
+  color: #22356f;
+}
+

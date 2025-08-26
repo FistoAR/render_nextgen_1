@@ -1,0 +1,457 @@
+.main {
+  height: auto;
+  width: 100%;
+}
+.aboutimg {
+  width: 100%;
+  height: auto;
+}
+.year_box {
+  margin: 0 15%;
+}
+.year_container {
+}
+.aboutimg_2022 {
+  height: 110px;
+}
+.about_text_container {
+  display: flex;
+  margin: 0 15%;
+  gap: 25px;
+}
+.about_text {
+  text-align: justify;
+}
+.core_values_container {
+  display: flex;
+  margin: 5% 15%;
+  gap: 25px;
+}
+.core_values_text_container {
+}
+.core_values_title {
+  font-size: xx-large;
+  font-weight: bold;
+}
+.core_values_description {
+  text-align: justify;
+  font-size: larger;
+}
+.core_values_imgdescription {
+  text-align: center;
+  font-size: larger;
+  color: #1e97c6;
+}
+.core_values_list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  flex-direction: row; /* clarify direction */
+}
+.core_value_item {
+  height: 150px;
+  width: calc(50% - 10px); /* subtract half the gap for each side */
+  box-sizing: border-box;
+  box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+  border-radius: 20px;
+  padding: 30px 30px;
+  display: flex;
+  background-color: #58c4cc;
+}
+.core_value_icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 45px;
+  color: white;
+}
+.core_value_text {
+  height: 100%;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  /* margin-top: 10%; */
+}
+.core_value_number {
+  color: #ffffff;
+  font-weight: bold;
+  font-size: 28px;
+  margin: 0;
+}
+.core_value_label {
+  color: #ffffff;
+  font-weight: 500;
+  font-size: 20px;
+  margin: 0;
+  text-align: center;
+}
+.mission_cointainer {
+    background-image: url("../assets/about/person.png");
+    padding: 5% 15%;
+    display: flex;
+    height: 450px;
+    width: 100%;
+    gap: 30%;
+  }
+  .mission_text_container {
+    width: 100%;
+    /* text-align: center; */
+  }
+  .mission_text_container2 {
+    height: 100%;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: end;
+    justify-content: end;
+    text-align: end;
+  }
+
+.logo_container {
+  padding: 5% 15%;
+}
+
+.logoGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 30px 50px; /* vertical and horizontal spacing */
+  justify-items: center;
+  align-items: center;
+  padding: 40px 30px;
+  background: #fff;
+  max-width: 1200px;
+  margin: 0 auto;
+  border: 2px solid #eee;
+}
+
+.logoItem {
+  position: relative;
+  background: white;
+  border-radius: 12px; /* Rounded corners */
+  padding: 10px;
+  width: 180px;
+  height: 150px;
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1;
+  overflow: hidden;
+}
+
+/* Pseudo element for gradient border */
+.logoItem::before {
+  content: "";
+  position: absolute;
+  inset: 0; /* top:0; right:0; bottom:0; left:0; */
+  padding: 0.13rem; /* Border thickness */
+  border-radius: inherit; /* Match parent's radius */
+  background: linear-gradient(90deg, #1e97c6, black); /* Your gradient */
+  -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  -webkit-mask-composite: destination-out;
+  mask-composite: exclude;
+  pointer-events: none;
+  z-index: -1; /* Behind content */
+}
+
+.logoImage {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+  display: block;
+}
+
+/*Mobile View*/
+@media only screen and (min-width: 320px) and (max-width: 480px) {
+  .year_box {
+    margin: 0 5%;
+  }
+  .aboutimg_2022 {
+    height: 40px;
+  }
+
+  .about_text_container {
+    margin: 0 5%;
+  }
+  .about_text_container {
+    display: block;
+    gap: 25px;
+  }
+  .about_person_img {
+    width: 100%;
+  }
+  .core_values_list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    align-items: center;
+    flex-direction: column; /* clarify direction */
+  }
+  
+.core_value_item {
+  height: 100px;
+  width: calc(100% - 10px); /* subtract half the gap for each side */
+  box-sizing: border-box;
+  box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+  border-radius: 20px;
+  padding: 30px 30px;
+  display: flex;
+  background-color: #58c4cc;
+}
+.core_value_icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 45px;
+  color: white;
+}
+.core_value_text {
+  height: 100%;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  /* margin-top: 10%; */
+}
+.core_value_number {
+  color: #ffffff;
+  font-weight: bold;
+  font-size: 28px;
+  margin: 0;
+}
+.core_value_label {
+  color: #ffffff;
+  font-weight: 500;
+  font-size: 20px;
+  margin: 0;
+  text-align: center;
+}
+
+
+  .core_values_img_container {
+    margin-top: 5%;
+  }
+  .core_values_container {
+    display: block;
+    margin: 5% 5%;
+    gap: 25px;
+  }
+  .core_img {
+    width: 100%;
+  }
+  .mission_cointainer {
+    background-image: url("../assets/about/person.png");
+    padding: 5% 15%;
+    display: block;
+    height: 450px;
+    width: 100%;
+    gap: 30%;
+  }
+  .mission_text_container {
+    width: 100%;
+    text-align: center;
+  }
+  .mission_text_container2 {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+  }
+  
+  
+}
+/*Tablet view*/
+@media only screen and (min-width: 481px) and (max-width: 768px) {
+  .year_box {
+    margin: 0 10%;
+  }
+  .aboutimg_2022 {
+    height: 60px;
+  }
+
+  .about_text_container {
+    margin: 0 5%;
+  }
+  .about_text_container {
+    display: block;
+    gap: 25px;
+  }
+  .about_person_img {
+    width: 100%;
+  }
+
+  
+  .core_value_item {
+  height: 120px;
+  width: calc(50% - 10px); /* subtract half the gap for each side */
+  box-sizing: border-box;
+  box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+  border-radius: 20px;
+  padding: 30px 30px;
+  display: flex;
+  background-color: #58c4cc;
+}
+.core_value_icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 45px;
+  color: white;
+}
+.core_value_text {
+  height: 100%;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  /* margin-top: 10%; */
+}
+.core_value_number {
+  color: #ffffff;
+  font-weight: bold;
+  font-size: 28px;
+  margin: 0;
+}
+.core_value_label {
+  color: #ffffff;
+  font-weight: 500;
+  font-size: 20px;
+  margin: 0;
+  text-align: center;
+}
+
+
+  .core_values_img_container {
+    margin-top: 3%;
+  }
+  .core_values_container {
+    display: block;
+    margin: 5% 5%;
+    gap: 25px;
+  }
+  .core_img {
+    width: 100%;
+  }
+
+  .mission_cointainer {
+    background-image: url("../assets/about/person.png");
+    padding: 5% 15%;
+    display: block;
+    height: 400px;
+    width: 100%;
+    gap: 30%;
+  }
+  .mission_text_container {
+    width: 100%;
+    text-align: center;
+  }
+  .mission_text_container2 {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+  }
+}
+/*small laptop view*/
+@media only screen and (min-width: 769px) and (max-width: 1200px) {
+  .year_box {
+    margin: 0 10%;
+  }
+  .aboutimg_2022 {
+    height: 100px;
+  }
+
+  .about_text_container {
+    margin: 0 5%;
+  }
+  .about_text_container {
+    display: block;
+    gap: 25px;
+  }
+  .about_person_img {
+    width: 100%;
+  }
+  .core_values_container {
+    display: flex;
+    margin: 5% 5%;
+    gap: 25px;
+  }
+  .core_values_text_container {
+  }
+  .core_values_title {
+    font-size: xx-large;
+    font-weight: bold;
+  }
+  .core_values_description {
+    text-align: justify;
+    font-size: larger;
+  }
+  .core_values_imgdescription {
+    text-align: center;
+    font-size: larger;
+    color: #1e97c6;
+  }
+
+  
+  .core_value_item {
+  height: 130px;
+  width: calc(50% - 10px); /* subtract half the gap for each side */
+  box-sizing: border-box;
+  box-shadow: rgba(0, 0, 0, 0.35) 0px 5px 15px;
+  border-radius: 20px;
+  padding: 30px 30px;
+  display: flex;
+  background-color: #58c4cc;
+}
+.core_value_icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 45px;
+  color: white;
+}
+.core_value_text {
+  height: 100%;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  /* margin-top: 10%; */
+}
+.core_value_number {
+  color: #ffffff;
+  font-weight: bold;
+  font-size: 28px;
+  margin: 0;
+}
+.core_value_label {
+  color: #ffffff;
+  font-weight: 500;
+  font-size: 20px;
+  margin: 0;
+  text-align: center;
+}
+
+
+
+  .core_values_img_container {
+    margin-top: 3%;
+  }
+  .core_values_container {
+    display: block;
+    margin: 5% 5%;
+    gap: 25px;
+  }
+  .core_img {
+    width: 100%;
+  }
+}

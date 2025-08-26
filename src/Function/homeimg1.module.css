@@ -1,0 +1,42 @@
+.collageContainer {
+  position: relative;
+  width: 320px;   
+  height: 330px;   
+  margin: auto;
+  /* background: repeating-linear-gradient(
+      90deg, 
+      #eaeaea 0 30px, 
+      #cde2f7 30px 50px
+    ); */
+}
+
+/* Shared styles for each image wrapper */
+.imgWrapper {
+  position: absolute;
+  overflow: hidden;
+  /* background: #fff; */
+  box-shadow: 0 6px 40px rgb(42 87 120 / 13%);
+}
+
+.leftImage {
+  top: 0;
+  right: 0;
+  width: auto;
+  height: auto;
+  z-index: 3;
+}
+
+.rightImage {
+  left: 0;
+  bottom: 0;
+  width: auto;
+  height: auto;
+  z-index: 2;
+}
+
+.imgWrapper img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}

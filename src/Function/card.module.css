@@ -1,0 +1,99 @@
+.card {
+  position: relative;
+  border-radius: 10px;
+  overflow: hidden;
+  cursor: pointer;
+  color: rgb(240, 240, 240);
+  box-shadow: 0 10px 30px 5px rgba(0, 0, 0, 0.2);
+  width: 20rem;
+  height: 30rem;
+  margin: 0 auto;
+}
+
+/* Dark overlay layer */
+.card::before {
+  content: '';
+  position: absolute;
+  top: 0; left: 0; right: 0; bottom: 0;
+  background: rgba(0, 0, 0, 0.6); /* initial dark overlay */
+  transition: background 0.3s ease;
+  z-index: 1; /* below content but over image */
+}
+
+/* Darker overlay on hover */
+.card:hover::before {
+  background: rgba(0, 0, 0, 0.7);
+  transition: background 0.3s ease;
+}
+
+.image {
+  position: absolute;
+  object-fit: cover;
+  width: 100%;
+  height: 100%;
+  top: 0;
+  left: 0;
+  opacity: 0.9;
+  transition: opacity 0.2s ease-out;
+  z-index: 0; /* behind overlay */
+}
+
+/* Make sure content is above overlay */
+.cardContent {
+  position: absolute;
+  left: 15px;
+  right: 30px;
+  bottom: 30px;  
+  color: rgb(240, 240, 240);
+  transform: translateY(50%);
+  transition: transform 0.3s ease-out, opacity 0.3s ease-out;
+  opacity: 1;
+  text-align: center;
+  z-index: 2;
+}
+
+.cardContent h3 {
+  font-weight: bold;
+  text-transform: capitalize;
+  transform: translateY(0);
+  transition: transform 0.3s ease-out;
+  text-align: center;
+}
+
+.cardContent p {
+  opacity: 0;
+  max-width: 100%;
+  transition: opacity 0.3s ease-out;
+  margin-top: 0;
+  display: block;
+  line-height: 25px;
+  text-align: center;
+}
+
+.card:hover .image {
+  opacity: 1;
+  transition: opacity 0.3s ease-in;
+}
+
+.card:hover .cardContent {
+  transform: translateY(0);
+  opacity: 1;
+}
+
+.card:hover .cardContent h3 {
+  transform: translateY(-60%);
+  transition-delay: 0.1s;
+}
+
+.card:hover .cardContent p{
+  opacity: 1;
+  transition-delay: 0.3s;
+}
+
+/* Responsive: center cards in single column view for narrow screens */
+@media (max-width: 985px) {
+  .card {
+    margin-left: auto;
+    margin-right: auto;
+  }
+}
